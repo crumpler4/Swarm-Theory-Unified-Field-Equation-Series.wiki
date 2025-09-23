@@ -49,8 +49,12 @@ Papers propose falsifiable predictions including interferometer phase shifts, re
 ⸻
 
 🧭 Purpose of this Wiki
-	•Provide background and easy navigation across the series.
-	•Maintain a download log for transparency.
-	•Host a FAQ and outreach resources for skeptics and physicists alike.
-	•Act as the reference hub separate from the repo README.
 
+•Provide background and easy 
+navigation across the series.
+
+•Maintain a download log for transparency.
+
+•Host a FAQ and outreach resources for skeptics and physicists alike.
+
+•Act as the reference hub separate from the repo README.
