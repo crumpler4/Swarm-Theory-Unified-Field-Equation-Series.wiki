@@ -1,6 +1,4 @@
-Welcome to the Swarm-Theory-Unified-Field-Equation-Series wiki!
-
-Swarm Theory: Unified Field Equation Series
+Welcome to the Swarm-Theory-Unified-Field-Equation- Series
 
 Welcome to the wiki for Swarm Theory: Unified Field Equation Series, developed by J. P. Crumpler.
 This project explores how the constants and laws of physics can be derived from coherence geometry — a lattice of tensioned membranes enclosing zero-nodes. From this substrate, classical physics (Maxwell, relativity), quantum mechanics, and gravitation emerge as unified consequences of geometry.
