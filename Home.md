@@ -34,14 +34,14 @@ Copenhagen assumes reality is undefined until observed, invoking wavefunction co
 
 Q: What does this theory actually derive?
 From lattice geometry, Swarm Theory has reproduced:
-	•	Planck’s constant (ℏ)
-	•	Fine-structure constant (α)
-	•	Elementary charge (e)
-	•	Vacuum permittivity (ε₀)
-	•	Vacuum permeability (μ₀)
-	•	Wave impedance (Z₀)
-	•	Maxwell’s equations in discrete timeless form
-	•	Unified Field Equation linking gravity and coherence
+	•Planck’s constant (ℏ)
+	•Fine-structure constant (α)
+	•Elementary charge (e)
+	•Vacuum permittivity (ε₀)
+	•Vacuum permeability (μ₀)
+	•Wave impedance (Z₀)
+	•Maxwell’s equations in discrete timeless form
+	•Unified Field Equation linking gravity and coherence
 
 Q: How can this be tested?
 Papers propose falsifiable predictions including interferometer phase shifts, redshift relationships, and coherence cut-offs. See Falsifiable Predictions from Swarm Theory for details.
@@ -49,8 +49,8 @@ Papers propose falsifiable predictions including interferometer phase shifts, re
 ⸻
 
 🧭 Purpose of this Wiki
-	•	Provide background and easy navigation across the series.
-	•	Maintain a download log for transparency.
-	•	Host a FAQ and outreach resources for skeptics and physicists alike.
-	•	Act as the reference hub separate from the repo README.
+	•Provide background and easy navigation across the series.
+	•Maintain a download log for transparency.
+	•Host a FAQ and outreach resources for skeptics and physicists alike.
+	•Act as the reference hub separate from the repo README.
 
