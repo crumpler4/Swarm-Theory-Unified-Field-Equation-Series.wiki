@@ -38,14 +38,14 @@ Copenhagen assumes reality is undefined until observed, invoking wavefunction co
 Q: What does this theory actually derive?
 
 From lattice geometry, Swarm Theory has reproduced:
-	•Planck’s constant (ℏ)
-	•Fine-structure constant (α)
-	•Elementary charge (e)
-	•Vacuum permittivity (ε₀)
-	•Vacuum permeability (μ₀)
-	•Wave impedance (Z₀)
-	•Maxwell’s equations in discrete timeless form
-	•Unified Field Equation linking gravity and coherence
+•Planck’s constant (ℏ)
+•Fine-structure constant (α)
+•Elementary charge (e)
+•Vacuum permittivity (ε₀)
+•Vacuum permeability (μ₀)
+•Wave impedance (Z₀)
+•Maxwell’s equations in discrete timeless form
+•Unified Field Equation linking gravity and coherence
 
 Q: How can this be tested?
 
