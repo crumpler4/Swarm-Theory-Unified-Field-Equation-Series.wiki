@@ -13,7 +13,7 @@ All papers are open-access and published on [Zenodo](https://zenodo.org/).
 
 | Title | Citation | DOI | Notes |
 |-------|----------|-----|-------|
-| Unified Field Equation | Crumpler, J. P. (2025). *Unified Field Equation: A Swarm Theory Derivation.* Zenodo. | [10.xxxx/zenodo.xxxxx](https://doi.org/10.xxxx/zenodo.xxxxx) | Core unification paper |
+| Unified Field Equation | Crumpler, J. P. (2025). *Unified Field Equation: A Swarm Theory Derivation.* Zenodo. | [10.5281/zenodo.17118609](https://doi.org/10.5281/zenodo.17118609) | Core unification paper |
 | Maxwell’s Equations from Coherence Geometry | Crumpler, J. P. (2025). *Maxwell’s Equations from Coherence Geometry: A Swarm Theory Derivation.* Zenodo. | [10.5281/zenodo.17180116](https://doi.org/10.5281/zenodo.17180116) | Timeless Maxwell |
 | Falsifiable Predictions from Swarm Theory | Crumpler, J. P. (2025). *Falsifiable Predictions from Swarm Theory: A Geometric Unified Field Framework.* Zenodo. | [10.5281/zenodo.17179259](https://doi.org/10.5281/zenodo.17179259) | Observable tests |
 | Elementary Charge | Crumpler, J. P. (2025). *Elementary Charge: A Swarm Theory Derivation.* Zenodo. | [10.5281/zenodo.17141219](https://doi.org/10.5281/zenodo.17141219) | Matches CODATA e |
